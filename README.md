@@ -91,10 +91,3 @@ CREATE TABLE IF NOT EXISTS students (
 - `frontend/` — Vite + React dashboard
 - `student_management.go`, `todo_app.go` — small local demos
 
-## What's next (suggestions)
-
-- Add unit tests for grade logic and controller handlers
-- Add migrations (Flyway, golang-migrate) and seed data
-- Add CI (GitHub Actions) and deployment instructions
-
-If you want, I can add a polished `README` section for deployment (Render/Heroku/Fly) or create a GitHub Actions workflow now.
